@@ -1541,10 +1541,8 @@ const fieldMap = {
 
 const AVAILABLE_AWARDS = [
   "Global Icon Awards 2026",
-  "Global Icon Awards 2026 – Washington, D.C., USA Edition",
+  "Global Icon Awards 2026 – Washington DC, USA Edition",
   "Global Icon Awards 2026 – Dubai Edition",
-  "Global Icon Awards 2026 – New Delhi Edition",
-  "Global Achievers Summit & Awards 2026 – Washington DC, USA Edition",
 ];
 
 const initialForm = {

@@ -85,28 +85,20 @@ export default function Home() {
   // Event Data
   const events = [
     {
-      title: "Global Icon Awards 2026 – Washington, D.C., USA Edition",
+      title: "Global Icon Awards 2026 – Washington DC, USA Edition",
       desc: "An elite international platform honoring leaders, innovators, and achievers from diverse fields who have made a global impact.",
-      date: "18 November 2026",
-      place: "Washington, D.C., USA",
+      date: "07 March 2027",
+      place: "Washington DC, USA",
       time: "TBA",
-      link: "/nominate?award=Global%20Icon%20Awards%202026%20%E2%80%93%20Washington%2C%20D.C.%2C%20USA%20Edition"
+      link: "/nominate?award=Global%20Icon%20Awards%202026%20%E2%80%93%20Washington%20DC%2C%20USA%20Edition"
     },
     {
       title: "Global Icon Awards 2026 – Dubai Edition",
       desc: "An elite international platform honoring leaders, innovators, and achievers from diverse fields who have made a global impact.",
-      date: "6 December 2026",
+      date: "31 January 2027",
       place: "Dubai, UAE",
       time: "TBA",
       link: "/nominate?award=Global%20Icon%20Awards%202026%20%E2%80%93%20Dubai%20Edition"
-    },
-    {
-      title: "Global Icon Awards 2026 – New Delhi Edition",
-      desc: "Celebrating prestigious leaders, excellence, and exceptional contribution to society on a national stage.",
-      date: "12 December 2026",
-      place: "New Delhi, India",
-      time: "TBA",
-      link: "/nominate?award=Global%20Icon%20Awards%202026%20%E2%80%93%20New%20Delhi%20Edition"
     },
   ];
 

@@ -52,25 +52,6 @@ const PrestigiousAward = ({ SECTION_BG }) => {
           date: "12th October 2026"
         }
       ]
-    },
-    {
-      title: "ASIA ALLIANCE SUMMIT & AWARDS 2026 – Dubai Edition",
-      subtitle: "Asia Alliance Dubai",
-      description:
-        "The Asia Alliance Summit & Awards 2026 is a premium event celebrating the visionaries, leaders, and most outstanding organizations that are shaping the future of the Asian continent. Hosted in Dubai on 30 October 2026, it brings together top professionals to honor exceptional contributions across various sectors.",
-      highlight: "Honouring Asian Leadership, Innovation & Impact.",
-      image: "/Awards/asia_alliance.jpg",
-      reverse: false,
-      link: "/nominate?award=ASIA%20ALLIANCE%20SUMMIT%20%26%20AWARDS%202026%20%E2%80%93%20Dubai%20Edition",
-      stats: ["Dubai, UAE", "Asia Alliance", "30 October 2026"],
-      destinations: [
-        {
-          flag: "🇦🇪",
-          country: "DUBAI",
-          city: "Dubai, UAE",
-          date: "30th October 2026"
-        }
-      ]
     }
   ];
 
