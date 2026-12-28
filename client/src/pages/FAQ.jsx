@@ -25,7 +25,7 @@ export default function FAQ() {
         },
         {
             q: `Where and when will the awards be held?`,
-            a: `${getAwardName()} 2026 will be organised in international editions, including Washington DC, USA Edition (07 March 2027 | Washington DC, USA) and Dubai Edition (31 January 2027 | Dubai, UAE). Detailed venue and schedule updates are shared on the official website.`,
+            a: `${getAwardName()} 2026 will be organised in international editions, including Washington DC, USA Edition (07 March 2027 | Washington DC, USA) and Dubai Edition (14 March 2027 | Dubai, UAE). Detailed venue and schedule updates are shared on the official website.`,
         },
         {
             q: "What are the benefits of participating?",

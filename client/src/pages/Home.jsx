@@ -95,7 +95,7 @@ export default function Home() {
     {
       title: "Global Icon Awards 2026 – Dubai Edition",
       desc: "An elite international platform honoring leaders, innovators, and achievers from diverse fields who have made a global impact.",
-      date: "31 January 2027",
+      date: "14 March 2027",
       place: "Dubai, UAE",
       time: "TBA",
       link: "/nominate?award=Global%20Icon%20Awards%202026%20%E2%80%93%20Dubai%20Edition"
